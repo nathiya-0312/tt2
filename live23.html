@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live text</title>
+</head>
+<body>
+    <h3>Live Text Preview</h3>
+
+<input type="text" id="name" placeholder="Type something" oninput="preview()">
+
+<p id="result"></p>
+
+<script>
+function preview(){
+    let text = document.getElementById("name").value;
+    document.getElementById("result").innerHTML = text;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Current Date</title>
+</head>
+<body>
+    <h3>Show Current Date</h3>
+
+<button onclick="showDate()">Show Date</button>
+
+<p id="date"></p>
+
+<script>
+function showDate(){
+    let today = new Date();
+    document.getElementById("date").innerHTML = today;
+}
+</script>
+</body>
+</html>

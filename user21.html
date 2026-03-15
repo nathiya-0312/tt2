@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+  
+ <h3>Login page</h3>
+
+<input type="text" id="user" placeholder="Enter the user name"><br>
+<input type="password" id="password" placeholder="Enter the password"><br>
+
+<button onclick="login()">Login</button>
+
+<p id="result"></p>
+
+<script>
+function login(){
+    let username = document.getElementById("user").value;
+    let password1 = document.getElementById("password").value;
+
+    if(username === "nathiya" && password1 === "12345"){
+        document.getElementById("result").innerHTML = "Login successfully";
+    }else{
+        document.getElementById("result").innerHTML = "Invalid username and password";
+    }
+}
+</script>
+</body>
+</html>

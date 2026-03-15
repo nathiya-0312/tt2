@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>password length</title>
+</head>
+<body>
+    <h3>Password Strength Check</h3>
+
+<input type="password" id="pass" placeholder="Enter password">
+<button onclick="check()">Check</button>
+
+<p id="result"></p>
+
+<script>
+function check(){
+    let password = document.getElementById("pass").value;
+
+    if(password.length >= 8){
+        document.getElementById("result").innerHTML = "Password Strong";
+    }else{
+        document.getElementById("result").innerHTML = "Password Weak";
+    }
+}
+</script>
+</body>
+</html>
